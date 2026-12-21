@@ -1,0 +1,12 @@
+# ARA 3079 — Fantasy Guide
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
+.cache/
+*.tmp
